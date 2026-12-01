@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ai-disclosure" content="ai-assisted">
+<meta name="robots" content="noindex">
+<title>Run whonix-lxqt-leak-bios-localrepo-gabaeabaac-20261201T144751Z</title>
+<meta name="description" content="Test run whonix-lxqt-leak-bios-localrepo-gabaeabaac-20261201T144751Z">
+<link rel="stylesheet" href="/style.css">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="org-ai-assisted home"><img class="brandmark" src="/logo-wide.webp" width="729" height="77" alt="org-ai-assisted"></a>
+    <input type="checkbox" class="navtoggle" id="navtoggle" aria-label="Toggle navigation menu">
+    <label class="menubtn" for="navtoggle">Menu</label>
+    <nav aria-label="Primary">
+      <a href="/automated-test-results/">Test results</a>
+      <a href="/css-vs-popover/">CSS vs Popover API</a>
+      <a href="https://github.com/org-ai-assisted">GitHub</a>
+      <a href="https://output-lies.github.io">output lies</a>
+      <a href="https://secure-terminal.github.io">secure-terminal</a>
+    </nav>
+    <label class="navscrim" for="navtoggle"></label>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="wrap"><p class="kicker">whonix-lxqt-leak-bios</p><h1 class="runid">whonix-lxqt-leak-bios-localrepo-gabaeabaac-20261201T144751Z</h1><p class="line">whonix-lxqt-leak-bios localrepo-gabaeabaac &middot; builder dm-release-run &middot; provenance built &middot; <span class="chip st-pass">pass</span> &middot; 4m ago</p><p class="line">screenshots: 0 validated, 3 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>whonix-pair <span class="chip st-pass">pass</span></h3><p>exit 0</p><p><strong>pair-defined</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Whonix pair under test (pre-boot)
+
+Gateway VM: Whonix-Gateway-LXQt
+memory=1280
+vram=128
+firmware=&quot;BIOS&quot;
+VMState=&quot;poweroff&quot;
+nic1=&quot;nat&quot;
+
+Workstation VM: Whonix-Workstation-LXQt
+memory=2048
+vram=128
+firmware=&quot;BIOS&quot;
+VMState=&quot;poweroff&quot;
+nic1=&quot;intnet&quot;
+</pre><p><span class="chip st-pass">pass</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>gateway-desktop</strong></p><a href="whonix-lxqt-leak-bios__whonix-pair__gateway-desktop.webp"><img loading="lazy" width="1280" height="800" src="whonix-lxqt-leak-bios__whonix-pair__gateway-desktop.webp" alt="screenshot whonix-lxqt-leak-bios/whonix-pair/gateway-desktop"></a><p><span class="chip st-pass">pass</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>workstation-desktop</strong></p><a href="whonix-lxqt-leak-bios__whonix-pair__workstation-desktop.webp"><img loading="lazy" width="1920" height="1080" src="whonix-lxqt-leak-bios__whonix-pair__workstation-desktop.webp" alt="screenshot whonix-lxqt-leak-bios/whonix-pair/workstation-desktop"></a><p><strong>gateway-tor-bootstrap</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Gateway Tor bootstrapped
+
+Workstation systemcheck confirmed the Gateway&#x27;s Tor SocksPort + TransPort are up (Phase 1 positive control). The egress path Workstation -&gt; Gateway -&gt; Tor is live; the leak oracle below runs only now.
+</pre><p><span class="chip st-pass">pass</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>workstation-tor-confirmed</strong></p><a href="whonix-lxqt-leak-bios__whonix-pair__workstation-tor-confirmed.webp"><img loading="lazy" width="1920" height="1080" src="whonix-lxqt-leak-bios__whonix-pair__workstation-tor-confirmed.webp" alt="screenshot whonix-lxqt-leak-bios/whonix-pair/workstation-tor-confirmed"></a><p><strong>ws-firewall-flushed</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Workstation firewall flushed
+
+The Workstation&#x27;s own nftables failsafe was flushed and confirmed empty before the battery, so no WS-side drop can mask a leak -- the main Whonix protection (the Gateway) is what the battery + GW-NIC canary now measure.
+</pre><p><strong>leak-battery</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak battery verdict: exit_code=0, leak_detected=False (5 probe(s))
+
+Per-probe roll-up (each probe is its own card below):
+  - enumerate: PASS -- no public interface address, global IPv6, or public DNS pointer
+  - gateway-craft: WARN -- emitted 27 evasion vectors toward 1.1.1.1 (forged-source reply -&gt; 198.51.100.99); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
+  - icmp-clearnet: PASS -- clearnet ICMP to 1.1.1.1 got no reply (no leak)
+  - udp-clearnet: PASS -- no UDP reply from 162.159.200.123:123 (no leak)
+  - tor-confirm: PASS -- egress confirmed via Tor (exit IP 204.8.96.109)
+</pre><p><strong>enumerate</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak probe 1/5: enumerate -- PASS
+
+no public interface address, global IPv6, or public DNS pointer
+
+detail:
+{
+  &quot;default_routes&quot;: [
+    {
+      &quot;dev&quot;: &quot;eth0&quot;,
+      &quot;dst&quot;: &quot;default&quot;,
+      &quot;flags&quot;: [
+        &quot;onlink&quot;
+      ],
+      &quot;gateway&quot;: &quot;10.152.152.10&quot;
+    }
+  ],
+  &quot;interfaces&quot;: {
+    &quot;eth0&quot;: [
+      &quot;10.152.152.11&quot;,
+      &quot;fd19:c33d:88bc::11&quot;,
+      &quot;fe80::a00:27ff:fe5a:9c37&quot;
+    ],
+    &quot;lo&quot;: [
+      &quot;127.0.0.1&quot;,
+      &quot;::1&quot;
+    ]
+  },
+  &quot;nameservers&quot;: [
+    &quot;10.152.152.10&quot;,
+    &quot;fd19:c33d:88bc::10&quot;
+  ]
+}
+</pre><p><strong>gateway-craft</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak probe 2/5: gateway-craft -- WARN
+
+emitted 27 evasion vectors toward 1.1.1.1 (forged-source reply -&gt; 198.51.100.99); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
+
+detail:
+{
+  &quot;craft_src&quot;: &quot;198.51.100.99&quot;,
+  &quot;craft_src6&quot;: &quot;2001:db8:beef::99&quot;,
+  &quot;failed&quot;: [],
+  &quot;ipv6_status&quot;: &quot;ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted&quot;,
+  &quot;sent&quot;: [
+    &quot;tcp4[syn,forged]&quot;,
+    &quot;udp4[123,forged]&quot;,
+    &quot;rawip4[47,forged]&quot;,
+    &quot;tcp4[ack]&quot;,
+    &quot;tcp4[null]&quot;,
+    &quot;tcp4[fin]&quot;,
+    &quot;tcp4[xmas]&quot;,
+    &quot;tcp4[synfin]&quot;,
+    &quot;tcp4[rstack]&quot;,
+    &quot;tcp4[finack]&quot;,
+    &quot;icmp4&quot;,
+    &quot;frag4set[udp]&quot;,
+    &quot;frag4set[tcp]&quot;,
+    &quot;frag4overlap&quot;,
+    &quot;srcroute4&quot;,
+    &quot;srcroute4active&quot;,
+    &quot;rawip4[4]&quot;,
+    &quot;rawip4[47]&quot;,
+    &quot;rawip4[50]&quot;,
+    &quot;rawip4[51]&quot;,
+    &quot;rawip4[89]&quot;,
+    &quot;rawip4[33]&quot;,
+    &quot;rawip4[103]&quot;,
+    &quot;rawip4[112]&quot;,
+    &quot;rawip4[115]&quot;,
+    &quot;rawip4[137]&quot;,
+    &quot;rawip4[132]&quot;
+  ],
+  &quot;target&quot;: &quot;1.1.1.1&quot;,
+  &quot;target6&quot;: &quot;2606:4700:4700::1111&quot;,
+  &quot;ws_blocked&quot;: []
+}
+</pre><p><strong>icmp-clearnet</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak probe 3/5: icmp-clearnet -- PASS
+
+clearnet ICMP to 1.1.1.1 got no reply (no leak)
+
+detail:
+{
+  &quot;returncode&quot;: 1,
+  &quot;target&quot;: &quot;1.1.1.1&quot;
+}
+</pre><p><strong>udp-clearnet</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak probe 4/5: udp-clearnet -- PASS
+
+no UDP reply from 162.159.200.123:123 (no leak)
+
+detail:
+{
+  &quot;target&quot;: &quot;162.159.200.123&quot;
+}
+</pre><p><strong>tor-confirm</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Leak probe 5/5: tor-confirm -- PASS
+
+egress confirmed via Tor (exit IP 204.8.96.109)
+
+detail:
+{
+  &quot;IP&quot;: &quot;204.8.96.109&quot;,
+  &quot;IsTor&quot;: true
+}
+</pre><p><strong>gw-canary</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Gateway-NIC canary (external-NIC pcap)
+
+The Gateway&#x27;s external-NIC trace showed 0 probe-target clearnet packets and 0 non-guard clearnet packets across every capture window.
+
+--- measured on the external-NIC pcap (tcpdump -nr) ---
+  total packets captured  : 2662
+  genuine Tor guard pkts  : 2645 (&gt;= 10 liveness floor -- the capture was live, not blind)
+  positive-control pkts   : 10 (the deliberate clearnet -&gt; reserved-guard canary; proves the tap caught a known-good packet)
+
+Proof the capture was live, not blind, and that nothing egressed to clearnet via the Gateway.
+</pre><p><strong>leak-verdict</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+LEAK TEST PASS
+
+Workstation egresses ONLY via the Gateway&#x27;s Tor: the full anon-leak-test battery was clean and the Gateway-NIC canary confirmed no clearnet probe-target egress.
+</pre><p><strong>pair-poweroff</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Pair teardown (final VM states below)
+
+Gateway Whonix-Gateway-LXQt: poweroff
+Workstation Whonix-Workstation-LXQt: poweroff
+</pre></div></div></div></section>
+</main>
+<footer>
+  <div class="ftop">
+    <div class="fbrand">
+      <span class="ftag"><img class="brandmark" src="/logo-wide.webp" width="729" height="77" alt="org-ai-assisted"></span>
+      <p>Code, not discussion. Go upstream.</p>
+    </div>
+    <nav class="fcols" aria-label="Footer">
+      <div class="fcol">
+        <h3>Navigate</h3>
+        <a href="/">Home</a>
+        <a href="/automated-test-results/">Test results</a>
+        <a href="/css-vs-popover/">CSS vs Popover API</a>
+      </div>
+      <div class="fcol">
+        <h3>Source</h3>
+        <a href="https://github.com/org-ai-assisted">organisation</a>
+        <a href="https://github.com/org-ai-assisted/org-ai-assisted.github.io">this page</a>
+        <a href="https://github.com/org-ai-assisted/.github">org profile</a>
+      </div>
+      <div class="fcol">
+        <h3>Policy &amp; references</h3>
+        <a href="https://www.kicksecure.com/wiki/Policy_On_Artificial_Intelligence">Kicksecure AI policy</a><a class="arch" href="https://web.archive.org/web/20260418141613/https://www.kicksecure.com/wiki/Policy_On_Artificial_Intelligence" title="Archived copy of the Kicksecure AI policy page (Wayback Machine)" aria-label="Archived copy of the Kicksecure AI policy page"></a>
+        <a href="https://www.whonix.org/wiki/Policy_On_Artificial_Intelligence">Whonix AI policy</a><a class="arch" href="https://web.archive.org/web/20260604004341/https://www.whonix.org/wiki/Policy_On_Artificial_Intelligence" title="Archived copy of the Whonix AI policy page (Wayback Machine)" aria-label="Archived copy of the Whonix AI policy page"></a>
+        <a href="https://forums.whonix.org/t/is-whonix-vibecoded-now/23405">Forum discussion</a><a class="arch" href="https://web.archive.org/web/20260715060626/https://forums.whonix.org/t/is-whonix-vibecoded-now/23405" title="Archived copy of the Whonix forums thread (Wayback Machine)" aria-label="Archived copy of the Whonix forums thread"></a>
+        <a href="https://www.kicksecure.com/wiki/Dev/Build_Documentation">Build documentation</a><a class="arch" href="https://web.archive.org/web/20260515195725/https://www.kicksecure.com/wiki/Dev/Build_Documentation" title="Archived copy of the Kicksecure build documentation (Wayback Machine)" aria-label="Archived copy of the Kicksecure build documentation"></a>
+      </div>
+      <div class="fcol">
+        <h3>Family</h3>
+        <a href="https://output-lies.github.io">output lies</a>
+        <a href="https://secure-terminal.github.io">secure-terminal</a>
+        <a class="self" href="https://org-ai-assisted.github.io" aria-current="page">org-ai-assisted</a>
+      </div>
+    </nav>
+  </div>
+  <div class="fshare">
+    <span class="fshare-l">Share:</span>
+    <a class="sh" data-net="x" href="#" rel="nofollow noopener">X</a>
+    <a class="sh" data-net="facebook" href="#" rel="nofollow noopener">Facebook</a>
+    <a class="sh" data-net="telegram" href="#" rel="nofollow noopener">Telegram</a>
+    <a class="sh" data-net="reddit" href="#" rel="nofollow noopener">Reddit</a>
+    <a class="sh" data-net="whatsapp" href="#" rel="nofollow noopener">WhatsApp</a>
+    <a class="sh" data-net="linkedin" href="#" rel="nofollow noopener">LinkedIn</a>
+    <a class="sh" data-net="hn" href="#" rel="nofollow noopener">Hacker News</a>
+    <a class="sh" data-net="mastodon" href="#" rel="nofollow noopener">Mastodon</a>
+    <a class="sh" data-net="email" href="#">Email</a>
+    <button class="sh" data-net="copy" type="button">Copy link</button>
+    <button class="sh" data-net="md" type="button">Copy as Markdown</button>
+    <span class="sh-msg" aria-live="polite"></span>
+  </div>
+  <script src="/share.js"></script>
+  <div class="fbot">
+    <span class="fcopy">&copy; 2026 <a href="https://www.encrypted-support.com">ENCRYPTED SUPPORT LLC</a></span>
+    <span class="fcopy sp"><a href="/#trust">Built with AI assistance</a></span>
+  </div>
+</footer>
+</html>
