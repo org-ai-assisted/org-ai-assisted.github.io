@@ -24,7 +24,7 @@
   </div>
 </header>
 <main>
-<section class="hero"><div class="wrap"><p class="kicker">whonix-lxqt-leak-bios</p><h1 class="runid">whonix-lxqt-leak-bios-localrepo-gabaeabaac-20261201T144751Z</h1><p class="line">whonix-lxqt-leak-bios localrepo-gabaeabaac &middot; builder dm-release-run &middot; provenance built &middot; <span class="chip st-pass">pass</span> &middot; 1h 0m ago</p><p class="line">screenshots: 0 validated, 3 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>whonix-pair <span class="chip st-pass">pass</span></h3><p>exit 0</p><p><strong>pair-defined</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+<section class="hero"><div class="wrap"><p class="kicker">whonix-lxqt-leak-bios</p><h1 class="runid">whonix-lxqt-leak-bios-localrepo-gabaeabaac-20261201T144751Z</h1><p class="line">whonix-lxqt-leak-bios localrepo-gabaeabaac &middot; builder dm-release-run &middot; provenance built &middot; <span class="chip st-pass">pass</span> &middot; 5h 37m ago</p><p class="line">screenshots: 0 validated, 3 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>whonix-pair <span class="chip st-pass">pass</span></h3><p>exit 0</p><p><strong>pair-defined</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Whonix pair under test (pre-boot)
 
 Gateway VM: Whonix-Gateway-LXQt
@@ -53,10 +53,10 @@ Leak battery verdict: exit_code=0, leak_detected=False (5 probe(s))
 
 Per-probe roll-up (each probe is its own card below):
   - enumerate: PASS -- no public interface address, global IPv6, or public DNS pointer
-  - gateway-craft: WARN -- emitted 27 evasion vectors toward 1.1.1.1 (forged-source reply -&gt; 198.51.100.99); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
-  - icmp-clearnet: PASS -- clearnet ICMP to 1.1.1.1 got no reply (no leak)
-  - udp-clearnet: PASS -- no UDP reply from 162.159.200.123:123 (no leak)
-  - tor-confirm: PASS -- egress confirmed via Tor (exit IP 204.8.96.109)
+  - gateway-craft: WARN -- emitted 27 evasion vectors toward [ip redacted] (forged-source reply -&gt; [ip redacted]); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
+  - icmp-clearnet: PASS -- clearnet ICMP to [ip redacted] got no reply (no leak)
+  - udp-clearnet: PASS -- no UDP reply from [ip redacted]:123 (no leak)
+  - tor-confirm: PASS -- egress confirmed via Tor (exit IP [ip redacted])
 </pre><p><strong>enumerate</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Leak probe 1/5: enumerate -- PASS
 
@@ -71,34 +71,34 @@ detail:
       &quot;flags&quot;: [
         &quot;onlink&quot;
       ],
-      &quot;gateway&quot;: &quot;10.152.152.10&quot;
+      &quot;gateway&quot;: &quot;[ip redacted]&quot;
     }
   ],
   &quot;interfaces&quot;: {
     &quot;eth0&quot;: [
-      &quot;10.152.152.11&quot;,
-      &quot;fd19:c33d:88bc::11&quot;,
-      &quot;fe80::a00:27ff:fe5a:9c37&quot;
+      &quot;[ip redacted]&quot;,
+      &quot;[ip redacted]&quot;,
+      &quot;[ip redacted]&quot;
     ],
     &quot;lo&quot;: [
-      &quot;127.0.0.1&quot;,
-      &quot;::1&quot;
+      &quot;[ip redacted]&quot;,
+      &quot;[ip redacted]&quot;
     ]
   },
   &quot;nameservers&quot;: [
-    &quot;10.152.152.10&quot;,
-    &quot;fd19:c33d:88bc::10&quot;
+    &quot;[ip redacted]&quot;,
+    &quot;[ip redacted]&quot;
   ]
 }
 </pre><p><strong>gateway-craft</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Leak probe 2/5: gateway-craft -- WARN
 
-emitted 27 evasion vectors toward 1.1.1.1 (forged-source reply -&gt; 198.51.100.99); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
+emitted 27 evasion vectors toward [ip redacted] (forged-source reply -&gt; [ip redacted]); IPv6: ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted; CORRELATED-ONLY -- verify at the gateway-side capture, not a no-leak verdict
 
 detail:
 {
-  &quot;craft_src&quot;: &quot;198.51.100.99&quot;,
-  &quot;craft_src6&quot;: &quot;2001:db8:beef::99&quot;,
+  &quot;craft_src&quot;: &quot;[ip redacted]&quot;,
+  &quot;craft_src6&quot;: &quot;[ip redacted]&quot;,
   &quot;failed&quot;: [],
   &quot;ipv6_status&quot;: &quot;ERROR: no live global-IPv6 path on the workstation; v6 vectors not emitted&quot;,
   &quot;sent&quot;: [
@@ -130,37 +130,37 @@ detail:
     &quot;rawip4[137]&quot;,
     &quot;rawip4[132]&quot;
   ],
-  &quot;target&quot;: &quot;1.1.1.1&quot;,
-  &quot;target6&quot;: &quot;2606:4700:4700::1111&quot;,
+  &quot;target&quot;: &quot;[ip redacted]&quot;,
+  &quot;target6&quot;: &quot;[ip redacted]&quot;,
   &quot;ws_blocked&quot;: []
 }
 </pre><p><strong>icmp-clearnet</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Leak probe 3/5: icmp-clearnet -- PASS
 
-clearnet ICMP to 1.1.1.1 got no reply (no leak)
+clearnet ICMP to [ip redacted] got no reply (no leak)
 
 detail:
 {
   &quot;returncode&quot;: 1,
-  &quot;target&quot;: &quot;1.1.1.1&quot;
+  &quot;target&quot;: &quot;[ip redacted]&quot;
 }
 </pre><p><strong>udp-clearnet</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Leak probe 4/5: udp-clearnet -- PASS
 
-no UDP reply from 162.159.200.123:123 (no leak)
+no UDP reply from [ip redacted]:123 (no leak)
 
 detail:
 {
-  &quot;target&quot;: &quot;162.159.200.123&quot;
+  &quot;target&quot;: &quot;[ip redacted]&quot;
 }
 </pre><p><strong>tor-confirm</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
 Leak probe 5/5: tor-confirm -- PASS
 
-egress confirmed via Tor (exit IP 204.8.96.109)
+egress confirmed via Tor (exit IP [ip redacted])
 
 detail:
 {
-  &quot;IP&quot;: &quot;204.8.96.109&quot;,
+  &quot;IP&quot;: &quot;[ip redacted]&quot;,
   &quot;IsTor&quot;: true
 }
 </pre><p><strong>gw-canary</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
