@@ -1,0 +1,46 @@
+{
+
+[
+
+2.473142] systemd[1]: Failed to start systemd-modules-load.service - Load k
+[FAILED] Failed to start systemd-modules-load.service - Load Kernel Modules.
+[FAILED] Failed to start systemd-modules-load.service - Load Kernel Modules.
+[FAILED] Failed to start systemd-modules-load.service - Load Kernel Modules.
+
+-589895]
+-605936]
+-606044)
+-209476)
+-209560]
+-374252]
+-524560)
+-573606)
+-573677]
+-573762]
+
+sysmaint-hoot [323] :
+sysmaint-hoot [323] :
+sysma int -boot [323]
+sysma int -boot [323]
+sysmaint-hoot [323] :
+sysma int -boot [1694]
+sysma int -boot [1199]
+sysmaint-hoot [323] :
+sysmaint-hoot [323] :
+sysmaint-boot [323] :
+
+dusr/ Libexec/user-sysma int -split/sysmaint-hoo
+
+INFO: account ‘sysmaint' autologin: ‘yes’
+
+INFO: Wayland session: ‘yes!
+
+INFO: USER Session boot detected.
+
+INFO: (kernel parameter ‘boot-role=sysmaint' is not present, ok.)
+averurite: INFO: Overuriting file: '/etc/greetd/contig.toml’
+averurite: INFO: Overuriting file: '/etc/greetd/wlgreet.toml'
+INFO: If installed, rads (Ram Adjusted Desktop Starter) should be starting, ok.
+
+INFO: (Because sysmaint-boot.target runs ‘Beforesrads.service' and ‘Wants=rads.service'.)
+dusr/Libexec/user-sysmaint-split/sysmaint-boot: END: with OK exit code:

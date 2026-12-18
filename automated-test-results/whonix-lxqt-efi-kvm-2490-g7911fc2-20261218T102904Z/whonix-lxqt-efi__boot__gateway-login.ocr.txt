@@ -1,0 +1,26 @@
+{_ 2.447932] systemd[1]: Failed to start systemd-modules-load.service - Load kK
+[FAILED] Failed to start systemd-modules-load.service - Load Kernel Modules.
+[FAILED] Failed to start systemd-modules-load.service - Load kernel Modules.
+[FAILED] Failed to start systemd-modules-load.service - Load Kernel Modules.
+395955] sysmaint-boot [322] : /usr/1ibexec/user-sysma int -split/sysma int -boo
+396112] sysmaint-boot [922]: INFO: account ‘sysmaint' autologin: ‘yes’
+-396182] sysmaint-boot [322]: INFO: Wayland session: 'yes'
+
+998367] sysmaint-boot [322]: INFO: USER Session boot detected.
+
+993428] sysmaint-boot [322]: INFO: (kernel parameter ‘hoot-role=sysmaint'
+present, ok.)
+
+-285553] sysmaint-boot [1312]: overurit
+-485088] sysmaint-boot [1433] : overurit
+
+INFO: Overuriting file: ‘/etc/greetd/config.toml’
+INFO: Overuriting file: '/etc/greetd/ulgreet.toml'
+
+-517315] sysmaint-boot [922]: INFO: If installed, rads (Ram Adjusted Desktop Starter) should be starting, ok.
+-517366] sysmaint-boot [922]: INFO: (Because sysmaint-hoot.target runs 'Before=rads.service' and ‘Want
+-517394] sysmaint-boot [922]: /usr/libexec/user-sysmaint-split/sysmaint-boot: END: with OK exit code:
+
+‘ads. service’
+
+)
