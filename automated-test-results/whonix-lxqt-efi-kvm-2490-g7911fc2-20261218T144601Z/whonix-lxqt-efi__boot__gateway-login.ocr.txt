@@ -1,0 +1,16 @@
+[ 4.220913] systemd{1]: Failed to start systemd-modules-load.service — Load K
+[FAILED] Failed to start systend-modules-load.service - Load Kernel Modules.
+[FAILED] Failed to start systend-modules-load.service - Load Kernel Modules.
+[FAILED] Failed to start systend-modules-load.service - Load Kernel Modules.
+
+[ 8.328125] sysmaint-boot [932]: /usr/]ibexec/user-sysmaint-sp] it/sysma in
+8.342146] sysmaint-boot [932]: INFO: account ’sysmaint’ autologin: ’yes
+
+8.353170] sysmaint-boot[93Z]: INFO: Wayland session: ’yes
+
+9.082481] sysmaint-boot[93Z1: INFO: USER Session boot detected.
+
+9.082553] sysmaint-boot [932]: INFO: (kernel parameter ’boot-role=sysmaint’ is not present, ok.)
+
+boo
+

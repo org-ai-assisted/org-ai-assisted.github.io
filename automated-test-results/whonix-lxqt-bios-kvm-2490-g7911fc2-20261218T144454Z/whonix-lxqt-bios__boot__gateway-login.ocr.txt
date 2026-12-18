@@ -1,0 +1,3 @@
+[ 10.0446981 sysmaint-boot[924]: vusr/libexecvuser—sysmaint-splitvsysmaint-boot: INFO: START
+[  10.0558051 sysmaint-boot [924]: INFO: account ’sysmaint’ autologin: ’yes’
+[  10.0565891 sysmaint-boot [924]: INFO: Wayland session: ’yes’
