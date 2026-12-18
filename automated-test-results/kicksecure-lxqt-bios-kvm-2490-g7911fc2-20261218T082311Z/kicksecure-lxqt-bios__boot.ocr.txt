@@ -1,0 +1,23 @@
+icksecure Setup Wizard
+
+Computels
+Kicksecure Setup Wizard
+Trash
+Empt
+(Empty) The setup-wizard-dist has been successfully completed.
+Please note the following default credentials:
+* Default username: user
+* Default password: No password required. (Passwordless login.)
+leer + Autologin: Enabled by default for account user
+
+No browser is installed by default, You may install one of several popular,
+‘open-source browsers by booting into "PERSISTENT Mode | SYSMAINT
+Session" and clicking “install a Browser".
+
+You can set a password and disable autologin by booting into "PERSISTENT
+
+Mode | SYSMAINT Session". See https://www.kicksecure,com/wiki/Sysmaint
+
+for more information.
+
+Click the "Ok" button to run systemcheck.
