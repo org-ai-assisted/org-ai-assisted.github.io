@@ -1,0 +1,27 @@
+BB &Kicksecure Setup Wizard | [ill user@localhost:~ [pts/0] o B 4 14:03:09
+
+P- | localhost:
+File Actions Edit View Help updatecheck
+
+updatecheck: Software
+updates available
+
+=== dmcheck 10 45 packages have updates
+is-system-running: running available.
+DMDIAGDONEMARK
+[user ~]% |
+
+user@localhost:~ [pts/0]
+
+
+BB &Kicksecure Setup Wizard | [ill user@localhost:~ [pts/0] o B 4 14:03:09
+P- | user@localhost:~ [pts/0]
+File Actions Edit View Help updatecheck x
+
+_ updatecheck: Software
+user@localhost:~ [pts/0] Mpdatestevaliabie
+=== dmcheck 10 === 45 packages have updates
+is-system-running: running available.
+DMDIAGDONEMARK
+[user ~]% |
+‘|

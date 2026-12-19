@@ -1,0 +1,51 @@
+BB &Kicksecure Setup Wizard | [ill user@localhost:~ [pts/0] ) 13:12:16
+
+File Actions Edit View Help
+user@localhost:~ [pts/0]
+
+You can adjust these settings using "Manage Passwords" and “Manage GUI Autologin"
+in the System Maintenance Panel
+See also: Physical Security[3
+
+Links
+
+[1] https: //ww.kicksecure.com/wiki/Login
+
+[2] https: //www.kicksecure.com/wiki/Systemcheck#Login Security Check_- Meaning of Colors
+
+[3] https: //www. kicksecure. com/wiki/Systemcheck#Physical Security Check
+
+(ARNT [systemcheck] tirdad - TCP ISN CPU Information Leak Protection[1]: Disabled
+Reason: kernel module 'tirdad' is NOT loaded
+
+- This only matters if internet connectivity is used
+
+- Secure Boot is enabled. Secure Boot DKMS Signing Key Enrollment may be required
+
+- Refer to the Kicksecure wiki: Secure Boot[2
+
+- No need to report this. Please read the documentation
+
+Links
+[1] https: //github.com/Kicksecure/tirdad
+[2] https: //ww.kicksecure.com/wiki/Secure Boot
+[INFO] [systemcheck] Kicksecure APT Repository: Enabled
+When the Kicksecure team releases TRIXIE updates,
+they will be AUTOMATICALLY installed (when you run apt-get dist-upgrade
+along with updated packages from the Debian team. Please read https://www.kicksecure.com/wiki/Trust to understand the risk
+If you want to change this, use
+sudo repository-dist
+[INFO] [systemcheck] Debian Package Update Check: Checking for software updates via apt-get... ( Documentation: https: //www.kicksecure.com/
+wiki/Update )
+[LiARVING] [systemcheck] Debian Package Update[1] Check Result: apt-get reports that packages can be updated
+Please update this machine
+Reboot into PERSISTENT Mode | SYSMAINT Session | system maintenance tasks and click “Install Updates" in the System Maintenance Panel
+
+Links
+[1] https: //www.kicksecure.com/wiki/Update
+[INFO] [systemcheck] Please donate
+
+See: https: //www.kicksecure.com/wiki/Donate
+DMDIAGDONEMARK
+[user ~)%
+

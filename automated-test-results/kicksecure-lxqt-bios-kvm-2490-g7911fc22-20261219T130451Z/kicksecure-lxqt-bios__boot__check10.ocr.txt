@@ -1,0 +1,24 @@
+BB &Kicksecure Setup Wizard | [ill user@localhost:~ [pts/0] 4) 13:06:55
+P- | localhost:
+
+File Actions Edit View Help
+user@localhost:~ [pts/0]
+
+=== dmcheck 10
+is-system-running
+DMDIAGDONEMARK
+[user ~]% |
+
+running
+
+
+BB &Kicksecure Setup Wizard | [ill user@localhost:~ [pts/0] o B 4 13:06:55
+P- | user@localhost:~ [pts/0]
+File Actions Edit View Help
+user@localhost:~ [pts/0]
+=== dmcheck 10 === |
+is-system-running: running
+DMDIAGDONEMARK
+[user ~]% |
+
+it~!

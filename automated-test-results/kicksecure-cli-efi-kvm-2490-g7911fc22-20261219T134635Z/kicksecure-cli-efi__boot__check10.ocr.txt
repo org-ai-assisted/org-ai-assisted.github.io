@@ -1,0 +1,12 @@
+dmcheck 10
+is-system-runnini
+DMD IAGDONEMARK
+luser 1%
+
+running
+
+=== dmcheck 1@ ===
+is-system-running: running
+DMD IAGDONEMARK
+
+luser 1%

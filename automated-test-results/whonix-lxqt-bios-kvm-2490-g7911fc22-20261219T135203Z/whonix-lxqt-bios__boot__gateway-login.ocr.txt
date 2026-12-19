@@ -1,0 +1,34 @@
+3.057272] sysmaint-boot [323] :
+9.069137] sysmaint-boot [923]
+9.069303] sysmaint-boot [923]
+9.783039] sysmaint-boot [323] :
+
+9.783766] sysmaint-boot [323] :
+
+10
+
+10
+
++4125] sysmaint-hoot [1262] :
+-288605] sysmaint-hoot [1399] :
+td/ulgreet.toml'
+10.346134] sysmaint-boot [323] :
+18.346197] sysmaint-boot [923]
+18.346222] sysmaint-boot [323] :
+
+éusr/ libexec/user-sysmaint-split/sysmaint-boo
+INFO: account ‘sysmaint' autologin: ‘yes
+
+INFO: Wayland session: ‘yes
+
+INFO: USER Session boot detected
+
+INFO: (kernel parameter ‘boot-role=sysmaint
+overwrite: INFO: Overuriting file: '/etc/ere
+overwrite: INFO: Overuriting file: ‘/etc/ere
+
+INFO: If installed, rads (Ram Adjusted Desktop Starter) should be starting, ok.
+INFO: (Because sysmaint-hoot.target runs 'Before=rads.service' and 'Wants=rads.service'
+/usr/ Libexec/user-sysmaint-split/sysmaint-boot: END: with OK exit code: 'o'
+
+)
