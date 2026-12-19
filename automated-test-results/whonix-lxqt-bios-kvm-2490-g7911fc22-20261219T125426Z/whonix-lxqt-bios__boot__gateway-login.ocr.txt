@@ -1,3 +1,0 @@
-{ 9.510911] sysmaint-boot [924]: /usr/libexec/user-sysmaint-split/sysmaint-boot: INFO: START
-[9.811834] sysmaint-boot [324]: INFO: account ‘sysmaint’ autalogin: ‘yes’
-[9.812611] sysmaint-boot [924]: INFO: Wayland session: ‘yes’

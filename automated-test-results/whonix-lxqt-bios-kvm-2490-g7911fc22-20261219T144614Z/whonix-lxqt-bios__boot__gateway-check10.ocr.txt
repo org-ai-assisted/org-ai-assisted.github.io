@@ -1,0 +1,25 @@
+A Whonix Setup Wizard W@W user@host:~ [pts/0]
+
+user@host:~ [pt:
+File Actions Edit View Help
+
+user@host:~ [pts/0]
+
+= dmcheck 10
+is-system-running
+DMDIAGDONEMARK
+
+[gateway user ~]% |
+
+running
+
+
+®© B B Qwhonix Setup wizard —_| ll user@host:~ [pts/0] A B 14:46:07
+P- | user@host:~ [pts/0]
+File Actions Edit View Help
+user@host:~ [pts/0]
+=== dmcheck 10 === a
+is-system-running: running
+DMDIAGDONEMARK
+[gateway user ~]% |
+it~!

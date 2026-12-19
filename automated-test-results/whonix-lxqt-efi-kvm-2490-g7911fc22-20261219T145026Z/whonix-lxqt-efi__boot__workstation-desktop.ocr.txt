@@ -1,0 +1,38 @@
+Computer
+
+Trash
+(Empty),
+
+User
+
+Whonix Setup Wizard
+
+The setup-wizard-dist has been successfully completed.
+Please note the following default
+
++ Default username:
++ Default password: No p: uired. (Passwordless login.)
++ Autologin: Enabled by default for account user
+
+You can set a password and disable autologin by booting into "PERSISTENT
+Mode | SYSMAINT Session". See
+for more information.
+
+Click the "OK" button to run syst
+
+® B @ GWwhonix Setup wizard A @ B 14:51:13
+Computer
+=
+Trash
+(Empty),
+seh
+Ga Whonix Setup Wizard - ox
+The setup-wizard-dist has been successfully completed.
+Please note the following default credentials:
+* Default username: user
+* Default password: No password required. (Passwordless login.)
++ Autologin: Enabled by default for account user
+You can set a password and disable autologin by booting into "PERSISTENT
+Mode | SYSMAINT Session". See
+for more information.
+Click the "OK" button to run systemcheck.
