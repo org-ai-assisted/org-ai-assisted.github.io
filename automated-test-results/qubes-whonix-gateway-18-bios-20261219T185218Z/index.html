@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="ai-disclosure" content="ai-assisted">
 <meta name="robots" content="noindex">
-<title>Run whonix-lxqt-bios-kvm-2490-g7911fc22-20261219T135203Z</title>
-<meta name="description" content="Test run whonix-lxqt-bios-kvm-2490-g7911fc22-20261219T135203Z">
+<title>Run qubes-whonix-gateway-18-bios-20261219T185218Z</title>
+<meta name="description" content="Test run qubes-whonix-gateway-18-bios-20261219T185218Z">
 <link rel="stylesheet" href="/style.css">
 <header class="nav">
   <div class="wrap">
@@ -24,7 +24,92 @@
   </div>
 </header>
 <main>
-<section class="hero"><div class="wrap"><p class="kicker">whonix-lxqt-bios</p><h1 class="runid">whonix-lxqt-bios-kvm-2490-g7911fc22-20261219T135203Z</h1><p class="line">whonix-lxqt-bios 2490-g7911fc22 &middot; builder dm-release-run &middot; provenance built &middot; target kvm &middot; <span class="chip st-fail">fail</span> &middot; 3h 50m ago</p><p class="line">screenshots: 0 validated, 3 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="issue"><h3>Firmware lane <span class="chip st-pass">pass</span></h3><p>declared <code>bios</code> &middot; detected <code>BIOS,BIOS</code> &middot; verified against the declared lane</p><pre class="steplog" tabindex="0">virsh dumpxml: firmware marker -&gt; BIOS,BIOS (declared BIOS)</pre></div><div class="fg"><div class="issue"><h3>boot <span class="chip st-fail">fail</span></h3><p>exit 5</p><p><span class="chip st-fail">fail</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>gateway-login</strong></p><a href="whonix-lxqt-bios__boot__gateway-login.webp"><img loading="lazy" width="1280" height="800" src="whonix-lxqt-bios__boot__gateway-login.webp" alt="screenshot whonix-lxqt-bios/boot/gateway-login"></a><p><a href="whonix-lxqt-bios__boot__gateway-login.ocr.txt" aria-label="OCR text for screenshot whonix-lxqt-bios/boot/gateway-login">OCR text</a></p><p><span class="chip st-fail">fail</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>workstation-desktop</strong></p><a href="whonix-lxqt-bios__boot__workstation-desktop.webp"><img loading="lazy" width="1920" height="1080" src="whonix-lxqt-bios__boot__workstation-desktop.webp" alt="screenshot whonix-lxqt-bios/boot/workstation-desktop"></a><p><a href="whonix-lxqt-bios__boot__workstation-desktop.ocr.txt" aria-label="OCR text for screenshot whonix-lxqt-bios/boot/workstation-desktop">OCR text</a></p><p><span class="chip st-fail">fail</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>workstation-check10</strong></p><a href="whonix-lxqt-bios__boot__workstation-check10.webp"><img loading="lazy" width="1920" height="1080" src="whonix-lxqt-bios__boot__workstation-check10.webp" alt="screenshot whonix-lxqt-bios/boot/workstation-check10"></a><p><a href="whonix-lxqt-bios__boot__workstation-check10.ocr.txt" aria-label="OCR text for screenshot whonix-lxqt-bios/boot/workstation-check10">OCR text</a></p></div></div></div></section>
+<section class="hero"><div class="wrap"><p class="kicker">qubes-whonix-gateway-18-bios</p><h1 class="runid">qubes-whonix-gateway-18-bios-20261219T185218Z</h1><p class="line">qubes-whonix-gateway-18-bios whonix-gateway-18 &middot; builder dm-qubes-image-test &middot; provenance built &middot; target kvm &middot; <span class="chip st-fail">fail</span> &middot; 31m ago</p><p class="line">sha256 <code class="runid">814d3ce2b1d000896d484c6258a20d709bd51ab774087847c2f983d8fea0f9fd</code></p><p class="line">screenshots: 0 validated, 1 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>boot <span class="chip st-fail">fail</span></h3><p>exit 1</p><pre class="steplog" tabindex="0">== standalone boot verdict (in-guest systemcheck via serial): /var/lib/image-tests/qubes/qubes-whonix-gateway-18-bios.2153168/serial/serial.log ==
+verdict: QUBES_BOOTTEST_VERDICT systemcheck=1 remount_secure=ok pam_namespace=ok
+FAIL: systemcheck --cli exit 1; guest diagnostics (full systemcheck output):
+
+Failed connect to local daemon
+
+Failed connect to local daemon
+
+Failed connect to local daemon
+
+Failed connect to local daemon
+
+[INFO] [systemcheck]  | Whonix-Gateway | TemplateVM | Sat Dec 19 18:52:04 UTC 2026
+
+INFO: Skipping check_system_ready because it was passed to --skip.
+
+INFO: Skipping check_services because it was passed to --skip.
+
+INFO: Skipping check_network_interfaces because it was passed to --skip.
+
+INFO: Skipping check_tor_bootstrap because it was passed to --skip.
+
+[INFO] [systemcheck] user-sysmaint-split installation check[1]: Installed
+
+
+
+Links:
+
+[1] https://www.kicksecure.com/wiki/sysmaint
+
+[INFO] [systemcheck] user-sysmaint-split session detection result: USER Session.
+
+Failed connect to local daemon
+
+[INFO] [systemcheck] Whonix Login[1] Security Check (Colors[2])
+
+:
+
++----------+--------------------------------------+
+
+| Users    | Password               GUI Autologin |
+
++----------+--------------------------------------+
+
+| root     | Restricted (Absent)    Disabled      |
+
+| user     | Locked (Absent)        Disabled      |
+
+| sysmaint | Absent                 Enabled       |
+
++----------+--------------------------------------+
+
+
+
+You can adjust these settings using &quot;Manage Passwords&quot; and &quot;Manage GUI Autologin&quot;
+
+in the System Maintenance Panel.
+
+See also: Physical Security[3].
+
+
+
+Links:
+
+[1] https://www.kicksecure.com/wiki/Login
+
+[2] https://www.kicksecure.com/wiki/Systemcheck#Login_Security_Check_-_Meaning_of_Colors
+
+[3] https://www.kicksecure.com/wiki/Systemcheck#Physical_Security_Check
+
+[INFO] [systemcheck] Whonix APT Repository: Enabled.
+
+When the Whonix team releases TRIXIE updates,
+
+they will be AUTOMATICALLY installed (when you run apt-get dist-upgrade)
+
+along with updated packages from the Debian team. Please read https://www.whonix.org/wiki/Trust to understand the risk.
+
+If you want to change this, use:
+
+    sudo repository-dist
+
+INFO: Skipping check_qubes_update_proxy because it was passed to --skip.
+PASS: remount-secure.service ran + succeeded (condition held, Result=success)
+INFO: pam_namespace observed on the user session (no failure logged)
+</pre><p><span class="chip st-fail">fail</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>login</strong></p><a href="qubes-whonix-gateway-18-bios__boot.webp"><img loading="lazy" width="1280" height="800" src="qubes-whonix-gateway-18-bios__boot.webp" alt="screenshot qubes-whonix-gateway-18-bios/boot"></a><p><a href="qubes-whonix-gateway-18-bios__boot.ocr.txt" aria-label="OCR text for screenshot qubes-whonix-gateway-18-bios/boot">OCR text</a></p></div></div></div></section>
 </main>
 <footer>
   <div class="ftop">
