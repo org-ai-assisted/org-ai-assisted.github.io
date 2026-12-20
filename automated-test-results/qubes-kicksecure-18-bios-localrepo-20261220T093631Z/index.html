@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ai-disclosure" content="ai-assisted">
+<meta name="robots" content="noindex">
+<title>Run qubes-kicksecure-18-bios-localrepo-20261220T093631Z</title>
+<meta name="description" content="Test run qubes-kicksecure-18-bios-localrepo-20261220T093631Z">
+<link rel="stylesheet" href="/style.css">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="org-ai-assisted home"><img class="brandmark" src="/logo-wide.webp" width="729" height="77" alt="org-ai-assisted"></a>
+    <input type="checkbox" class="navtoggle" id="navtoggle" aria-label="Toggle navigation menu">
+    <label class="menubtn" for="navtoggle">Menu</label>
+    <nav aria-label="Primary">
+      <a href="/automated-test-results/">Test results</a>
+      <a href="/css-vs-popover/">CSS vs Popover API</a>
+      <a href="https://github.com/org-ai-assisted">GitHub</a>
+      <a href="https://output-lies.github.io">output lies</a>
+      <a href="https://secure-terminal.github.io">secure-terminal</a>
+    </nav>
+    <label class="navscrim" for="navtoggle"></label>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="wrap"><p class="kicker">qubes-kicksecure-18-bios-localrepo</p><h1 class="runid">qubes-kicksecure-18-bios-localrepo-20261220T093631Z</h1><p class="line">qubes-kicksecure-18-bios-localrepo kicksecure-18 &middot; builder dm-qubes-image-test &middot; provenance built &middot; target kvm &middot; <span class="chip st-pass">pass</span> &middot; 10m ago</p><p class="line">sha256 <code class="runid">253f8ca03716d5ecaf1e3da0e8531618b43aedb65a596037610756ee1e39bcb1</code></p><p class="line">screenshots: 0 validated, 1 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="issue"><h3>Local apt repo manifest: kicksecure (134 packages)</h3><p>complete name=version manifest delivered to the guest &middot; source <em>unverified</em></p><p>repo <code>/home/admin/derivative-binary/aptrepo_local/kicksecure</code></p><pre class="steplog" tabindex="0">age-api=3:0.6-1
+anon-apt-sources-list=3:8.0-1
+anon-connection-wizard=1:11.5-1
+anon-shared-build-apt-sources-tpo=3:7.3-1
+apparmor-profile-dist=3:10.7-1
+apparmor-profile-hexchat=3:5.7-1
+apparmor-profile-thunderbird=3:6.3-1
+apparmor-profile-torbrowser=3:10.0-1
+apparmor-profiles-kicksecure=3:37.8-1
+binaries-freedom=0:3.5-1
+bindp=3:4.8-1
+bootclockrandomization=3:8.3-1
+browser-choice=3:3.8-1
+calamares-settings-debian=13.1.9-1
+damngpl=3:4.9-1
+deb.torproject.org-keyring=2025.08.08
+debug-misc=3:6.4-1
+desktop-config-dist-dependencies=3:19.1-1
+desktop-config-dist=3:19.1-1
+developer-meta-files=3:62.3-1
+dist-baremetal-cli=3:37.8-1
+dist-baremetal-gui-all=3:37.8-1
+dist-baremetal-gui-lxqt=3:37.8-1
+dist-base-files=3:16.6-1
+dist-general-cli=3:37.8-1
+dist-general-gui-all=3:37.8-1
+dist-general-gui-lxqt=3:37.8-1
+dist-general-server=3:37.8-1
+dist-nonqubes-cli=3:37.8-1
+dist-nonqubes-gui-all=3:37.8-1
+dist-nonqubes-gui-lxqt=3:37.8-1
+dist-qubes-cli=3:37.8-1
+dist-qubes-gui-all=3:37.8-1
+dist-qubes-gui-lxqt=3:37.8-1
+dist-system-metadata=3:1.1-1
+dist-vm-cli=3:37.8-1
+dist-vm-gui-all=3:37.8-1
+dummy-contrib=3:37.8-1
+dummy-dependency-apparmor-profiles-kicksecure=3:37.8-1
+dummy-dependency-bindp=3:37.8-1
+dummy-dependency-browser-choice=3:37.8-1
+dummy-dependency-efibootmgr=3:37.8-1
+dummy-dependency-electrum=3:37.8-1
+dummy-dependency-firefox-esr=3:37.8-1
+dummy-dependency-hardened-malloc=3:37.8-1
+dummy-dependency-keyutils=3:37.8-1
+dummy-dependency-kloak=3:37.8-1
+dummy-dependency-lxqt-policykit=3:37.8-1
+dummy-dependency-mokutil=3:37.8-1
+dummy-dependency-mta=3:37.8-1
+dummy-dependency-qubes-core-agent-passwordless-root=3:37.8-1
+dummy-dependency-sbsigntool=3:37.8-1
+dummy-dependency-sway=3:37.8-1
+dummy-dependency-tb-starter=3:37.8-1
+dummy-dependency-tb-updater=3:37.8-1
+dummy-dependency-tirdad=3:37.8-1
+dummy-dependency-virtualbox-guest-utils=3:37.8-1
+dummy-dependency-virtualbox-guest-x11=3:37.8-1
+dummy-dependency-xorg-vm=3:37.8-1
+dummy-nonfree=3:37.8-1
+firmware-freedom=3:37.8-1
+firmware-nonfreedom-network=3:37.8-1
+firmware-nonfreedom-noarch=3:37.8-1
+firmware-nonfreedom=3:37.8-1
+genmkfile=3:22.7-1
+grub-live-dracut=3:11.5-1
+grub-live=3:11.5-1
+hardened-kernel=3:5.8-1
+helper-scripts-tests=3:55.6-1
+helper-scripts=3:55.6-1
+icon-pack-dist=3:5.4-1
+initializer-dist=3:9.6-1
+kicksecure-baremetal-cli=3:37.8-1
+kicksecure-baremetal-gui-lxqt=3:37.8-1
+kicksecure-baremetal-server=3:37.8-1
+kicksecure-base-files=3:11.1-1
+kicksecure-ci-tiny-do-not-use=3:37.8-1
+kicksecure-general-cli=3:37.8-1
+kicksecure-general-gui-all=3:37.8-1
+kicksecure-general-gui-lxqt=3:37.8-1
+kicksecure-network-conf-gui=3:7.1-1
+kicksecure-network-conf=3:7.1-1
+kicksecure-nonqubes-cli=3:37.8-1
+kicksecure-nonqubes-gui-all=3:37.8-1
+kicksecure-nonqubes-gui-lxqt=3:37.8-1
+kicksecure-packages-dependencies-pre=3:37.8-1
+kicksecure-qubes-cli=3:37.8-1
+kicksecure-qubes-gui-all=3:37.8-1
+kicksecure-qubes-gui-lxqt=3:37.8-1
+kicksecure-qubes-server=3:37.8-1
+kicksecure-vm-cli=3:37.8-1
+kicksecure-vm-gui-all=3:37.8-1
+kicksecure-vm-gui-lxqt=3:37.8-1
+kicksecure-vm-server=3:37.8-1
+kicksecure-welcome-page=3:7.9-1
+legacy-dist=3:21.7-1
+libvirt-dist=3:12.7-1
+live-config-dist=3:11.5-1
+lxqt-wayland-session=0.3.0-1
+mediawiki-shell=3:8.2-1
+msgcollector-gui=3:18.1-1
+msgcollector=3:18.1-1
+open-link-confirmation=3:9.4-1
+privleap=3:7.1-1
+rads=3:9.0-1
+ram-wipe=3:4.6-1
+repository-dist-wizard=3:14.1-1
+repository-dist=3:14.1-1
+sandbox-app-launcher=0:7.7-1
+sdwdate-gui=1:15.7-1
+sdwdate=3:29.6-1
+security-misc-desktop=3:54.2-1
+security-misc-server=3:54.2-1
+security-misc-shared=3:54.2-1
+serial-console-enable=3:5.2-1
+setup-dist=3:12.6-1
+setup-wizard-dist=3:13.6-1
+swap-file-creator=3:9.7-1
+sysmaint-panel=3:5.6-1
+systemcheck=3:53.3-1
+tb-default-browser=3:9.4-1
+tb-starter=3:19.2-1
+tb-updater=3:48.5-1
+timesanitycheck=3:10.6-1
+tirdad-dkms=0:0.3.5-1
+tirdad=0:0.3.5-1
+tor-control-panel=1:8.6-1
+tor-ctrl=3:7.4-1
+tor-geoipdb=0.4.9.14-1~d13.trixie+1
+tor=0.4.9.14-1~d13.trixie+1
+usability-misc=3:42.1-1
+user-sysmaint-split=3:13.1-1
+virtualbox-guest-additions-iso=1:7.2.12.1-1
+vm-config-dist=3:18.5-1</pre></div><div class="fg"><div class="issue"><h3>boot <span class="chip st-pass">pass</span></h3><p>exit 0</p><pre class="steplog" tabindex="0">== standalone boot verdict (in-guest systemcheck via serial): /var/lib/image-tests/qubes/qubes-kicksecure-18-bios.1154394/serial/serial.log ==
+verdict: QUBES_BOOTTEST_VERDICT systemcheck=0 remount_secure=ok pam_namespace=absent
+PASS: systemcheck --cli exit 0 (every non-skipped check passed)
+PASS: remount-secure.service ran + succeeded (condition held, Result=success)
+INFO: pam_namespace not separately observed (absent) -- non-gating (needs pam debug logging to prove)
+</pre><p><span class="chip st-pass">pass</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>login</strong></p><a href="qubes-kicksecure-18-bios-localrepo__boot.webp"><img loading="lazy" width="1280" height="800" src="qubes-kicksecure-18-bios-localrepo__boot.webp" alt="screenshot qubes-kicksecure-18-bios-localrepo/boot"></a><p><a href="qubes-kicksecure-18-bios-localrepo__boot.ocr.txt" aria-label="OCR text for screenshot qubes-kicksecure-18-bios-localrepo/boot">OCR text</a></p></div></div></div></section>
+</main>
+<footer>
+  <div class="ftop">
+    <div class="fbrand">
+      <span class="ftag"><img class="brandmark" src="/logo-wide.webp" width="729" height="77" alt="org-ai-assisted"></span>
+      <p>Code, not discussion. Go upstream.</p>
+    </div>
+    <nav class="fcols" aria-label="Footer">
+      <div class="fcol">
+        <h3>Navigate</h3>
+        <a href="/">Home</a>
+        <a href="/automated-test-results/">Test results</a>
+        <a href="/css-vs-popover/">CSS vs Popover API</a>
+      </div>
+      <div class="fcol">
+        <h3>Source</h3>
+        <a href="https://github.com/org-ai-assisted">organisation</a>
+        <a href="https://github.com/org-ai-assisted/org-ai-assisted.github.io">this page</a>
+        <a href="https://github.com/org-ai-assisted/.github">org profile</a>
+      </div>
+      <div class="fcol">
+        <h3>Policy &amp; references</h3>
+        <a href="https://www.kicksecure.com/wiki/Policy_On_Artificial_Intelligence">Kicksecure AI policy</a><a class="arch" href="https://web.archive.org/web/20260418141613/https://www.kicksecure.com/wiki/Policy_On_Artificial_Intelligence" title="Archived copy of the Kicksecure AI policy page (Wayback Machine)" aria-label="Archived copy of the Kicksecure AI policy page"></a>
+        <a href="https://www.whonix.org/wiki/Policy_On_Artificial_Intelligence">Whonix AI policy</a><a class="arch" href="https://web.archive.org/web/20260604004341/https://www.whonix.org/wiki/Policy_On_Artificial_Intelligence" title="Archived copy of the Whonix AI policy page (Wayback Machine)" aria-label="Archived copy of the Whonix AI policy page"></a>
+        <a href="https://forums.whonix.org/t/is-whonix-vibecoded-now/23405">Forum discussion</a><a class="arch" href="https://web.archive.org/web/20260715060626/https://forums.whonix.org/t/is-whonix-vibecoded-now/23405" title="Archived copy of the Whonix forums thread (Wayback Machine)" aria-label="Archived copy of the Whonix forums thread"></a>
+        <a href="https://www.kicksecure.com/wiki/Dev/Build_Documentation">Build documentation</a><a class="arch" href="https://web.archive.org/web/20260515195725/https://www.kicksecure.com/wiki/Dev/Build_Documentation" title="Archived copy of the Kicksecure build documentation (Wayback Machine)" aria-label="Archived copy of the Kicksecure build documentation"></a>
+      </div>
+      <div class="fcol">
+        <h3>Family</h3>
+        <a href="https://output-lies.github.io">output lies</a>
+        <a href="https://secure-terminal.github.io">secure-terminal</a>
+        <a class="self" href="https://org-ai-assisted.github.io" aria-current="page">org-ai-assisted</a>
+      </div>
+    </nav>
+  </div>
+  <div class="fshare">
+    <span class="fshare-l">Share:</span>
+    <a class="sh" data-net="x" href="#" rel="nofollow noopener">X</a>
+    <a class="sh" data-net="facebook" href="#" rel="nofollow noopener">Facebook</a>
+    <a class="sh" data-net="telegram" href="#" rel="nofollow noopener">Telegram</a>
+    <a class="sh" data-net="reddit" href="#" rel="nofollow noopener">Reddit</a>
+    <a class="sh" data-net="whatsapp" href="#" rel="nofollow noopener">WhatsApp</a>
+    <a class="sh" data-net="linkedin" href="#" rel="nofollow noopener">LinkedIn</a>
+    <a class="sh" data-net="hn" href="#" rel="nofollow noopener">Hacker News</a>
+    <a class="sh" data-net="mastodon" href="#" rel="nofollow noopener">Mastodon</a>
+    <a class="sh" data-net="email" href="#">Email</a>
+    <button class="sh" data-net="copy" type="button">Copy link</button>
+    <button class="sh" data-net="md" type="button">Copy as Markdown</button>
+    <span class="sh-msg" aria-live="polite"></span>
+  </div>
+  <script src="/share.js"></script>
+  <div class="fbot">
+    <span class="fcopy">&copy; 2026 <a href="https://www.encrypted-support.com">ENCRYPTED SUPPORT LLC</a></span>
+    <span class="fcopy sp"><a href="/#trust">Built with AI assistance</a></span>
+  </div>
+</footer>
+</html>
