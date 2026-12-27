@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="ai-disclosure" content="ai-assisted">
 <meta name="robots" content="noindex">
-<title>Run qubes-whonix-gateway-18-bios-20261219T194158Z</title>
-<meta name="description" content="Test run qubes-whonix-gateway-18-bios-20261219T194158Z">
+<title>Run whonix-cli-inst-bios-18-2-3-6-ga-cli-fix-20261227T170231Z</title>
+<meta name="description" content="Test run whonix-cli-inst-bios-18-2-3-6-ga-cli-fix-20261227T170231Z">
 <link rel="stylesheet" href="/style.css">
 <header class="nav">
   <div class="wrap">
@@ -24,92 +24,31 @@
   </div>
 </header>
 <main>
-<section class="hero"><div class="wrap"><p class="kicker">qubes-whonix-gateway-18-bios</p><h1 class="runid">qubes-whonix-gateway-18-bios-20261219T194158Z</h1><p class="line">qubes-whonix-gateway-18-bios whonix-gateway-18 &middot; builder dm-qubes-image-test &middot; provenance built &middot; target kvm &middot; <span class="chip st-fail">fail</span> &middot; 5d 23h ago</p><p class="line">sha256 <code class="runid">814d3ce2b1d000896d484c6258a20d709bd51ab774087847c2f983d8fea0f9fd</code></p><p class="line">screenshots: 0 validated, 1 unvalidated, 0 mismatch, 0 OCR error</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>boot <span class="chip st-fail">fail</span></h3><p>exit 1</p><pre class="steplog" tabindex="0">== standalone boot verdict (in-guest systemcheck via serial): /var/lib/image-tests/qubes/qubes-whonix-gateway-18-bios.2359305/serial/serial.log ==
-verdict: QUBES_BOOTTEST_VERDICT systemcheck=124 remount_secure=ok pam_namespace=ok
-FAIL: systemcheck --cli exit 124; guest diagnostics (full systemcheck output):
-
-/usr/libexec/systemcheck/systemcheck: WARNING: Cannot communicate with privleapd. Socket &#x27;/run/privleapd/comm/1000&#x27; does not exist. Cannot use privleap.
-
-
-
-You might be able to create a privleap socket by executing: sudo leapctl --create &#x27;user&#x27;
-
-/usr/libexec/systemcheck/systemcheck: WARNING: Cannot communicate with privleapd. Socket &#x27;/run/privleapd/comm/1000&#x27; does not exist. Cannot use privleap.
-
-
-
-You might be able to create a privleap socket by executing: sudo leapctl --create &#x27;user&#x27;
-
-/usr/libexec/helper-scripts/try-wait-for-privleap-socket-ready: WARNING: Cannot communicate with privleapd. Socket &#x27;/run/privleapd/comm/1000&#x27; does not exist. Cannot use privleap.
-
-
-
-You might be able to create a privleap socket by executing: sudo leapctl --create &#x27;user&#x27;
-
-Failed connect to local daemon
-
-Failed connect to local daemon
-
-Failed connect to local daemon
-
-Failed connect to local daemon
-
-[INFO] [systemcheck]  | Whonix-Gateway | TemplateVM | Sat Dec 19 19:40:28 UTC 2026
-
-INFO: Skipping check_system_ready because it was passed to --skip.
-
-[WARNING] [systemcheck] Temporary Directory Test Result: Unsafe The parent temp directory /tmp must be a non-symlink directory owned by root and with permissions set to 1777.
-
-[WARNING] [systemcheck] Account &#x27;user&#x27; cannot use privleap[1] and is not a member of group &#x27;privleap&#x27;. Some applications will not function properly.
-
-
-
-Possible fix:
-
-To fix, reboot into PERSISTENT Mode | SYSMAINT Session | system maintenance tasks, click &quot;Open Terminal&quot; in the System Maintenance Panel, and run:sudo adduser user privleap
-
-
-
-Links:
-
-[1] https://www.kicksecure.com/wiki/Privleap
-
-[ERROR] [systemcheck] Check &#x27;leaprun privleapd-check-config&#x27; result: System misconfiguration detected. No need to panic. This is not a severe issue. However, other tests may be affected due to this.
-
-
-
-The following command:
-
-leaprun privleapd-check-config ; echo $?
-
-was expected to succeed with an exit code of zero (successful privilege escalation). A non-zero exit code indicates an unexpected result.
-
-
-
-exit_code: 255
-
-
-
-privilege_escalation_tool_output:
-
+<section class="hero"><div class="wrap"><p class="kicker">whonix-cli-inst-bios</p><h1 class="runid">whonix-cli-inst-bios-18-2-3-6-ga-cli-fix-20261227T170231Z</h1><p class="line">whonix-cli-inst-bios 18.2.3.6-ga-cli-fix &middot; builder dm-release-run &middot; provenance built &middot; target virtualbox &middot; <span class="chip st-inconclusive">inconclusive</span> &middot; 16m ago</p><p class="sub"><a href="../">back to all results</a></p></div></section><section class="cat"><div class="wrap"><h2 class="catname">Run detail</h2><div class="fg"><div class="issue"><h3>whonix-func <span class="chip st-inconclusive">inconclusive</span></h3><p>exit 2</p><pre class="steplog" tabindex="0">dm-whonix-pair: [functional-cli] boot Gateway (Whonix-Gateway-CLI)
 ERROR: Could not connect to privleapd!
+dm-whonix-pair: ERROR: could not set next_entry=persistent-sysmaint offline via the &#x27;vbox-grub-set-next-boot-mode&#x27; privleap action (installed? runner in vboxusers? disk/passphrase/format correct?)
+dm-whonix-pair: ERROR: clean-live: cannot select sysmaint offline on &#x27;Whonix-Gateway-CLI&#x27; -- a provisioning failure, not a WS leak
+</pre><p><strong>pair-defined</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Whonix pair under test (pre-boot)
 
-[ERROR] [systemcheck] Check &#x27;leaprun check-privleap&#x27; result: System misconfiguration detected. No need to panic. This is not a severe issue. However, other tests may be affected due to this.
+Gateway VM: Whonix-Gateway-CLI
+memory=768
+vram=16
+firmware=&quot;BIOS&quot;
+VMState=&quot;poweroff&quot;
+nic1=&quot;nat&quot;
 
+Workstation VM: Whonix-Workstation-CLI
+memory=768
+vram=16
+firmware=&quot;BIOS&quot;
+VMState=&quot;poweroff&quot;
+nic1=&quot;intnet&quot;
+</pre><p><strong>failure</strong></p><pre class="steplog" tabindex="0">[state card -- rendered text, not a screenshot]
+Run failed (rc=2)
 
-
-The following command:
-
-leaprun check-privleap ; echo $?
-
-was expected to succeed with an exit code of zero (successful privilege escalation). A non-zero exit code indicates an unexpected result.
-
-
-
-exit_code: 255
-PASS: remount-secure.service ran + succeeded (condition held, Result=success)
-INFO: pam_namespace observed on the user session (no failure logged)
-</pre><p><span class="chip st-fail">fail</span> <span class="chip st-inconclusive">content: UNVALIDATED (no golden)</span> <strong>login</strong></p><a href="qubes-whonix-gateway-18-bios__boot.webp"><img loading="lazy" width="1280" height="800" src="qubes-whonix-gateway-18-bios__boot.webp" alt="screenshot qubes-whonix-gateway-18-bios/boot"></a><p><a href="qubes-whonix-gateway-18-bios__boot.ocr.txt" aria-label="OCR text for screenshot qubes-whonix-gateway-18-bios/boot">OCR text</a></p></div></div></div></section>
+clean-live: cannot select sysmaint offline on &#x27;Whonix-Gateway-CLI&#x27; -- a provisioning failure, not a WS leak
+</pre></div></div></div></section>
 </main>
 <footer>
   <div class="ftop">
