@@ -1,0 +1,21 @@
+C4 & W Wkicksecure-release-249... OB Bo:
+Kicksecure-release-2490-g7911fc22e64d [Running] - Oracle VirtualBox
+
+File Machine View Input Devices Help
+
+LS
+
+systend[1]: Failed to start systend-modules-load.service ~ Load Kernel Modules.
+1 Failed to start systemd-modules-load.service - Load Kernel Modules.
+Please enter passphrase for disk rootfs (luks-9849618-ca60-438b-bf57-a358da4d5f31):
+
+2C OBB BGO right ceri
+
+74 GB Wkicksecure-release-249... co 8 > 00:00
+Kicksecure-release-2490-g7911fc22e64d [Running] - Oracle VirtualBox
+File. Machine View Input Devices Help
+Ls
+systend[1]: Failed to start systend-modules-load.service - Load Kernel Modules.
+lf 1 Failed to start systend-modules-load.seruice - Load Kernel Modules.
+Please enter passphrase for disk rootfs (luks~9£849618-ca60-438b-bf57-a358da4d5£31): ++esereeseeeeseeeeseeeeseeneeee
+@ COU MSO right cen

@@ -1,0 +1,28 @@
+C4 & W Wkicksecure-release-249... cB Boo:
+Kicksecure-release-2490-g7911fc22e64d [Running] - Oracle VirtualBox
+
+File Machine View Input Devices Help
+
+LS
+
+stem will st:
+
+PE
+
+@ COU # El Gright cu
+
+TA & WB WW kicksecure-release-249... OB _ & 00:00
+Kicksecure-release-2490-g7911fc22e64d [Running] - Oracle VirtualBox
+File. Machine View Input Devices Help
+Ls
+WM
+Choose boot mode
+System will start in 4 seconds
+@ PERSISTENT Mode | USER Session | daily activities
+PERSISTENT Mode | SYSMAINT Session | system maintenance tasks
+LIVE Mode | USER Session | disposable use
+LIVE Mode | SYSMAINT Session | maintenance test ing
+REMOVE user-sysmaint-split | enable unrestricted admin mode
+Use up and down keys to select a boot mode and then press ENTER. To edit commands before booting,
+press 'e'. To access a command line, press ‘c'. To leave a submenu, press ‘Esc’.
+@ COB © Bright ctri

@@ -1,0 +1,96 @@
+te Oracle VirtualBox Manager - 5 *
+File Machine Help
+
+oe & >.
+
+New Open Settings Start
+| =
+ml) Details a) ao
+& General
+Name: Kicksecure-release-2490-g7911fc22e64d
+Operating System: Debian (64-bit)
+syst 7
+BH System Kicksecure-
+Base Memory: 4096 MB
+release-2490-
+Processors: 7
+Boot Order: Floppy, Optical, Hard Disk g7911fc22e64d
+EFI: Enabled
+
+Secure Boot: Enabled
+‘Acceleration: Nested Paging, KVM Paravirtualization
+
+© Display
+
+Video Memory: 128 MB
+Graphics Controller: _  VMSVGA
+Remote Desktop Server: Disabled
+Recordin Disabled
+
+© storage
+
+Controller:
+SATA
+
+SATA Port 0: Kicksecure-release-2490-97911fc22e64d.Dngzpf.vdi (Normal, 25.00 GB)
+Controller: IDE
+
+( Audio
+
+Host Driver: Null Audio
+Controller: ICH AC97
+
+@ Network
+Adapter 1: Intel PRO/1000 MT Desktop (NAT)
+
+Ouse
+
+USB Controller: OHC!
+Device Filters: 0 (0 active)
+
+(Gi Shared folders
+None
+
+© Description
+None
+
+
+NS Oracle VirtualBox Manager - 0 x
+File Machine Help
+oOo @ SD.
+New Open Settings Start
+Ai Beam ml) Details a) ao
+& General & Preview
+fol} Name: Kicksecure-release-2490-g7911fc22e64d OO
+Operating System: Debian (64-bit)
+syst 7
+al BH System Kicksecure-
+Base Memory: 4096 MB . 7
+fa Processors: 7 release-2490
+Boot Order: Floppy, Optical, Hard Disk g7911fc22e64d
+al EFI: Enabled
+Secure Boot: Enabled
+‘Acceleration: Nested Paging, KVM Paravirtualization
+© Display
+Video Memory: 128 MB
+Graphics Controller: VMSVGA
+Remote Desktop Server: Disabled
+Recording: Disabled
+@ storage
+Controller:
+SATA
+SATA Port 0: Kicksecure-release-2490-g7911fc22e64d.Dngzpf.vdi (Normal, 25.00 GB)
+Controller: IDE
+() Audio
+Host Driver: Null Audio
+Controller: ICH AC97
+@ Network
+Adapter 1: Intel PRO/1000 MT Desktop (NAT)
+O uss
+USB Controller: OHC!
+Device Filters: 0 (0 active)
+(Gl Shared folders
+None
+© Description
+None
+[2

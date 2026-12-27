@@ -1,0 +1,54 @@
+File Machine View Input Devices Help
+
+Kicksecure Installer
+
+Welcome
+
+Location
+
+Keyboard
+
+Partitions
+Summary
+Install
+
+Finish
+
+@ G Wikicksecure-release-249...
+
+Kicksecure-release-2490-97911fc22e64d [Running] - Oracle VirtualBox
+
+All done.
+
+Kicksecure 18 has been installed on your computer.
+
+You may now restart into your new system, or continue using the Kicksecure Live environment.
+
+Vv) Restart now
+
+7 B 00:00
+
+- 3x
+
+né6 B ~ 12:43:04
+
+BO’ COB# WAG ®Rright ctr
+
+@ BB Wkicksecure-release-249... OB _ & 00:00
+w Kicksecure-release-2490-g7911fc22e64d [Running] - Oracle VirtualBox - 3x
+File. Machine View Input Devices Help
+G B i. Kicksecure installer a 6 © B © 12:43:04
+Ch
+A
+Welcome
+Location
+Keyboard
+Partitions
+Summary
+Install
+Finish
+All done.
+Kicksecure 18 has been installed on your computer.
+You may now restart into your new system, or continue using the Kicksecure Live environment.
+V| Restart now
+BOLE COB WEA Right ctr
